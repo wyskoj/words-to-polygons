@@ -1,0 +1,8 @@
+# NER model (training and prediction). Install torch for your CUDA version first:
+# https://pytorch.org/get-started/locally/ (the reported runs used torch 2.11.0+cu128).
+torch>=2.11
+transformers==5.18.0
+tokenizers>=0.23
+accelerate>=1.15
+safetensors>=0.8
+numpy>=2.5

@@ -1,0 +1,317 @@
+[
+  {
+    "text": "BEARING",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#e74c3c",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "BEARING_CARDINAL",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#c0392b",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "DISTANCE",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#2980b9",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "UNIT",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#3498db",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "CURVE_DIRECTION",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#8e44ad",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "RADIUS",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#9b59b6",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "CENTRAL_ANGLE",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#af7ac5",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "ARC_LENGTH",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#bb8fce",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "CHORD_BEARING",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#d2b4de",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "CHORD_LENGTH",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#e8daef",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "TANGENT_BEARING",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#a569bd",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "CURVE_TYPE",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#76448a",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "THENCE",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#f39c12",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "POB",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#e67e22",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "POC",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#d35400",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "ALONG_REF",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#f5b041",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "TO_REF",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#f8c471",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "MONUMENT",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#7f8c8d",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "CLOSURE",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#ba4a00",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "ALIQUOT_PART",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#27ae60",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "SECTION",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#2ecc71",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "TOWNSHIP",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#229954",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "RANGE",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#1e8449",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "MERIDIAN",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#52be80",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "PLSS_CORNER",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#186a3b",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "LOT",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#16a085",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "BLOCK",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#1abc9c",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "SUBDIVISION",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#48c9b0",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "ADDITION",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#45b39d",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "TRACT",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#138d75",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "COUNTY",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#7d3c98",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "STATE",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#6c3483",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "MUNICIPALITY",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#8e44ad",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "ADJOINER",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#34495e",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "RIGHT_OF_WAY",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#2c3e50",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "EASEMENT",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#5d6d7e",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "WATER_FEATURE",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#3498db",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "EXCEPTION",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#c0392b",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "INCLUSION",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#27ae60",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "AREA",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#f1c40f",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "APPROXIMATION",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#f7dc6f",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "STRIP_WIDTH",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#d4ac0d",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "RECORDING_REF",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#95a5a6",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "NON_DESCRIPTION",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#bdc3c7",
+    "text_color": "#ffffff"
+  },
+  {
+    "text": "GOVT_LOT",
+    "prefix_key": null,
+    "suffix_key": null,
+    "background_color": "#1e8449",
+    "text_color": "#ffffff"
+  }
+]

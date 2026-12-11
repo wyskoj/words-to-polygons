@@ -1,0 +1,607 @@
+{
+ "1001": {
+  "zone": "GA_E",
+  "name": "Georgia East",
+  "epsg": 26966
+ },
+ "1002": {
+  "zone": "GA_W",
+  "name": "Georgia West",
+  "epsg": 26967
+ },
+ "101": {
+  "zone": "AL_E",
+  "name": "Alabama East",
+  "epsg": 26929
+ },
+ "102": {
+  "zone": "AL_W",
+  "name": "Alabama West",
+  "epsg": 26930
+ },
+ "1101": {
+  "zone": "ID_E",
+  "name": "Idaho East",
+  "epsg": 26968
+ },
+ "1102": {
+  "zone": "ID_C",
+  "name": "Idaho Central",
+  "epsg": 26969
+ },
+ "1103": {
+  "zone": "ID_W",
+  "name": "Idaho West",
+  "epsg": 26970
+ },
+ "1201": {
+  "zone": "IL_E",
+  "name": "Illinois East",
+  "epsg": 26971
+ },
+ "1202": {
+  "zone": "IL_W",
+  "name": "Illinois West",
+  "epsg": 26972
+ },
+ "1301": {
+  "zone": "IN_E",
+  "name": "Indiana East",
+  "epsg": 26973
+ },
+ "1302": {
+  "zone": "IN_W",
+  "name": "Indiana West",
+  "epsg": 26974
+ },
+ "1401": {
+  "zone": "IA_N",
+  "name": "Iowa North",
+  "epsg": 26975
+ },
+ "1402": {
+  "zone": "IA_S",
+  "name": "Iowa South",
+  "epsg": 26976
+ },
+ "1501": {
+  "zone": "KS_N",
+  "name": "Kansas North",
+  "epsg": 26977
+ },
+ "1502": {
+  "zone": "KS_S",
+  "name": "Kansas South",
+  "epsg": 26978
+ },
+ "1601": {
+  "zone": "KY_N",
+  "name": "Kentucky North",
+  "epsg": 2205
+ },
+ "1602": {
+  "zone": "KY_S",
+  "name": "Kentucky South",
+  "epsg": 26980
+ },
+ "1701": {
+  "zone": "LA_N",
+  "name": "Louisiana North",
+  "epsg": 26981
+ },
+ "1702": {
+  "zone": "LA_S",
+  "name": "Louisiana South",
+  "epsg": 26982
+ },
+ "1801": {
+  "zone": "ME_E",
+  "name": "Maine East",
+  "epsg": 26983
+ },
+ "1802": {
+  "zone": "ME_W",
+  "name": "Maine West",
+  "epsg": 26984
+ },
+ "1900": {
+  "zone": "MD",
+  "name": "Maryland",
+  "epsg": 26985
+ },
+ "2001": {
+  "zone": "MA_M",
+  "name": "Massachusetts Mainland",
+  "epsg": 26986
+ },
+ "2002": {
+  "zone": "MA_I",
+  "name": "Massachusetts Island",
+  "epsg": 26987
+ },
+ "201": {
+  "zone": "AZ_E",
+  "name": "Arizona East",
+  "epsg": 26948
+ },
+ "202": {
+  "zone": "AZ_C",
+  "name": "Arizona Central",
+  "epsg": 26949
+ },
+ "203": {
+  "zone": "AZ_W",
+  "name": "Arizona West",
+  "epsg": 26950
+ },
+ "2111": {
+  "zone": "MI_N",
+  "name": "Michigan North",
+  "epsg": 26988
+ },
+ "2112": {
+  "zone": "MI_C",
+  "name": "Michigan Central",
+  "epsg": 26989
+ },
+ "2113": {
+  "zone": "MI_S",
+  "name": "Michigan South",
+  "epsg": 26990
+ },
+ "2201": {
+  "zone": "MN_N",
+  "name": "Minnesota North",
+  "epsg": 26991
+ },
+ "2202": {
+  "zone": "MN_C",
+  "name": "Minnesota Central",
+  "epsg": 26992
+ },
+ "2203": {
+  "zone": "MN_S",
+  "name": "Minnesota South",
+  "epsg": 26993
+ },
+ "2301": {
+  "zone": "MS_E",
+  "name": "Mississippi East",
+  "epsg": 26994
+ },
+ "2302": {
+  "zone": "MS_W",
+  "name": "Mississippi West",
+  "epsg": 26995
+ },
+ "2401": {
+  "zone": "MO_E",
+  "name": "Missouri East",
+  "epsg": 26996
+ },
+ "2402": {
+  "zone": "MO_C",
+  "name": "Missouri Central",
+  "epsg": 26997
+ },
+ "2403": {
+  "zone": "MO_W",
+  "name": "Missouri West",
+  "epsg": 26998
+ },
+ "2500": {
+  "zone": "MT",
+  "name": "Montana",
+  "epsg": 32100
+ },
+ "2600": {
+  "zone": "NE",
+  "name": "Nebraska",
+  "epsg": 32104
+ },
+ "2701": {
+  "zone": "NV_E",
+  "name": "Nevada East",
+  "epsg": 32107
+ },
+ "2702": {
+  "zone": "NV_C",
+  "name": "Nevada Central",
+  "epsg": 32108
+ },
+ "2703": {
+  "zone": "NV_W",
+  "name": "Nevada West",
+  "epsg": 32109
+ },
+ "2800": {
+  "zone": "NH",
+  "name": "New Hampshire",
+  "epsg": 32110
+ },
+ "2900": {
+  "zone": "NJ",
+  "name": "New Jersey",
+  "epsg": 32111
+ },
+ "3001": {
+  "zone": "NM_E",
+  "name": "New Mexico East",
+  "epsg": 32112
+ },
+ "3002": {
+  "zone": "NM_C",
+  "name": "New Mexico Central",
+  "epsg": 32113
+ },
+ "3003": {
+  "zone": "NM_W",
+  "name": "New Mexico West",
+  "epsg": 32114
+ },
+ "301": {
+  "zone": "AR_N",
+  "name": "Arkansas North",
+  "epsg": 26951
+ },
+ "302": {
+  "zone": "AR_S",
+  "name": "Arkansas South",
+  "epsg": 26952
+ },
+ "3101": {
+  "zone": "NY_E",
+  "name": "New York East",
+  "epsg": 32115
+ },
+ "3102": {
+  "zone": "NY_C",
+  "name": "New York Central",
+  "epsg": 32116
+ },
+ "3103": {
+  "zone": "NY_W",
+  "name": "New York West",
+  "epsg": 32117
+ },
+ "3104": {
+  "zone": "NY_LI",
+  "name": "New York Long Island",
+  "epsg": 32118
+ },
+ "3200": {
+  "zone": "NC",
+  "name": "North Carolina",
+  "epsg": 32119
+ },
+ "3301": {
+  "zone": "ND_N",
+  "name": "North Dakota North",
+  "epsg": 32120
+ },
+ "3302": {
+  "zone": "ND_S",
+  "name": "North Dakota South",
+  "epsg": 32121
+ },
+ "3401": {
+  "zone": "OH_N",
+  "name": "Ohio North",
+  "epsg": 32122
+ },
+ "3402": {
+  "zone": "OH_S",
+  "name": "Ohio South",
+  "epsg": 32123
+ },
+ "3501": {
+  "zone": "OK_N",
+  "name": "Oklahoma North",
+  "epsg": 32124
+ },
+ "3502": {
+  "zone": "OK_S",
+  "name": "Oklahoma South",
+  "epsg": 32125
+ },
+ "3601": {
+  "zone": "OR_N",
+  "name": "Oregon North",
+  "epsg": 32126
+ },
+ "3602": {
+  "zone": "OR_S",
+  "name": "Oregon South",
+  "epsg": 32127
+ },
+ "3701": {
+  "zone": "PA_N",
+  "name": "Pennsylvania North",
+  "epsg": 32128
+ },
+ "3702": {
+  "zone": "PA_S",
+  "name": "Pennsylvania South",
+  "epsg": 32129
+ },
+ "3800": {
+  "zone": "RI",
+  "name": "Rhode Island",
+  "epsg": 32130
+ },
+ "3900": {
+  "zone": "SC",
+  "name": "South Carolina",
+  "epsg": 32133
+ },
+ "4001": {
+  "zone": "SD_N",
+  "name": "South Dakota North",
+  "epsg": 32134
+ },
+ "4002": {
+  "zone": "SD_S",
+  "name": "South Dakota South",
+  "epsg": 32135
+ },
+ "401": {
+  "zone": "CA_1",
+  "name": "California Zone 1",
+  "epsg": 26941
+ },
+ "402": {
+  "zone": "CA_2",
+  "name": "California Zone 2",
+  "epsg": 26942
+ },
+ "403": {
+  "zone": "CA_3",
+  "name": "California Zone 3",
+  "epsg": 26943
+ },
+ "404": {
+  "zone": "CA_4",
+  "name": "California Zone 4",
+  "epsg": 26944
+ },
+ "405": {
+  "zone": "CA_5",
+  "name": "California Zone 5",
+  "epsg": 26945
+ },
+ "406": {
+  "zone": "CA_6",
+  "name": "California Zone 6",
+  "epsg": 26946
+ },
+ "4100": {
+  "zone": "TN",
+  "name": "Tennessee",
+  "epsg": 32136
+ },
+ "4201": {
+  "zone": "TX_N",
+  "name": "Texas North",
+  "epsg": 32137
+ },
+ "4202": {
+  "zone": "TX_NC",
+  "name": "Texas North Central",
+  "epsg": 32138
+ },
+ "4203": {
+  "zone": "TX_C",
+  "name": "Texas Central",
+  "epsg": 32139
+ },
+ "4204": {
+  "zone": "TX_SC",
+  "name": "Texas South Central",
+  "epsg": 32140
+ },
+ "4205": {
+  "zone": "TX_S",
+  "name": "Texas South",
+  "epsg": 32141
+ },
+ "4301": {
+  "zone": "UT_N",
+  "name": "Utah North",
+  "epsg": 32142
+ },
+ "4302": {
+  "zone": "UT_C",
+  "name": "Utah Central",
+  "epsg": 32143
+ },
+ "4303": {
+  "zone": "UT_S",
+  "name": "Utah South",
+  "epsg": 32144
+ },
+ "4400": {
+  "zone": "VT",
+  "name": "Vermont",
+  "epsg": 32145
+ },
+ "4501": {
+  "zone": "VA_N",
+  "name": "Virginia North",
+  "epsg": 32146
+ },
+ "4502": {
+  "zone": "VA_S",
+  "name": "Virginia South",
+  "epsg": 32147
+ },
+ "4601": {
+  "zone": "WA_N",
+  "name": "Washington North",
+  "epsg": 32148
+ },
+ "4602": {
+  "zone": "WA_S",
+  "name": "Washington South",
+  "epsg": 32149
+ },
+ "4701": {
+  "zone": "WV_N",
+  "name": "West Virginia North",
+  "epsg": 32150
+ },
+ "4702": {
+  "zone": "WV_S",
+  "name": "West Virginia South",
+  "epsg": 32151
+ },
+ "4801": {
+  "zone": "WI_N",
+  "name": "Wisconsin North",
+  "epsg": 32152
+ },
+ "4802": {
+  "zone": "WI_C",
+  "name": "Wisconsin Central",
+  "epsg": 32153
+ },
+ "4803": {
+  "zone": "WI_S",
+  "name": "Wisconsin South",
+  "epsg": 32154
+ },
+ "4901": {
+  "zone": "WY_E",
+  "name": "Wyoming East",
+  "epsg": 32155
+ },
+ "4902": {
+  "zone": "WY_EC",
+  "name": "Wyoming East Central",
+  "epsg": 32156
+ },
+ "4903": {
+  "zone": "WY_WC",
+  "name": "Wyoming West Central",
+  "epsg": 32157
+ },
+ "4904": {
+  "zone": "WY_W",
+  "name": "Wyoming West",
+  "epsg": 32158
+ },
+ "5001": {
+  "zone": "AK_1",
+  "name": "Alaska Zone 1",
+  "epsg": 26931
+ },
+ "5002": {
+  "zone": "AK_2",
+  "name": "Alaska Zone 2",
+  "epsg": 26932
+ },
+ "5003": {
+  "zone": "AK_3",
+  "name": "Alaska Zone 3",
+  "epsg": 26933
+ },
+ "5004": {
+  "zone": "AK_4",
+  "name": "Alaska Zone 4",
+  "epsg": 26934
+ },
+ "5005": {
+  "zone": "AK_5",
+  "name": "Alaska Zone 5",
+  "epsg": 26935
+ },
+ "5006": {
+  "zone": "AK_6",
+  "name": "Alaska Zone 6",
+  "epsg": 26936
+ },
+ "5007": {
+  "zone": "AK_7",
+  "name": "Alaska Zone 7",
+  "epsg": 26937
+ },
+ "5008": {
+  "zone": "AK_8",
+  "name": "Alaska Zone 8",
+  "epsg": 26938
+ },
+ "5009": {
+  "zone": "AK_9",
+  "name": "Alaska Zone 9",
+  "epsg": 26939
+ },
+ "501": {
+  "zone": "CO_N",
+  "name": "Colorado North",
+  "epsg": 26953
+ },
+ "5010": {
+  "zone": "AK_10",
+  "name": "Alaska Zone 10",
+  "epsg": 26940
+ },
+ "502": {
+  "zone": "CO_C",
+  "name": "Colorado Central",
+  "epsg": 26954
+ },
+ "503": {
+  "zone": "CO_S",
+  "name": "Colorado South",
+  "epsg": 26955
+ },
+ "5101": {
+  "zone": "HI_1",
+  "name": "Hawaii Zone 1",
+  "epsg": 26961
+ },
+ "5102": {
+  "zone": "HI_2",
+  "name": "Hawaii Zone 2",
+  "epsg": 26962
+ },
+ "5103": {
+  "zone": "HI_3",
+  "name": "Hawaii Zone 3",
+  "epsg": 26963
+ },
+ "5104": {
+  "zone": "HI_4",
+  "name": "Hawaii Zone 4",
+  "epsg": 26964
+ },
+ "5105": {
+  "zone": "HI_5",
+  "name": "Hawaii Zone 5",
+  "epsg": 26965
+ },
+ "600": {
+  "zone": "CT",
+  "name": "Connecticut",
+  "epsg": 26956
+ },
+ "700": {
+  "zone": "DE",
+  "name": "Delaware",
+  "epsg": 26957
+ },
+ "901": {
+  "zone": "FL_E",
+  "name": "Florida East",
+  "epsg": 26958
+ },
+ "902": {
+  "zone": "FL_W",
+  "name": "Florida West",
+  "epsg": 26959
+ },
+ "903": {
+  "zone": "FL_N",
+  "name": "Florida North",
+  "epsg": 26960
+ }
+}

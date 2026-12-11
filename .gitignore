@@ -1,0 +1,11 @@
+# Model weights (see README)
+models/
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+ner/flat_records.jsonl
+out/
+georeference/output/

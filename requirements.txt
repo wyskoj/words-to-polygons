@@ -1,0 +1,7 @@
+# Pipeline (Scrivener, Gunter, georeferencing). Tested on Python 3.13.
+pydantic>=2.12
+shapely>=2.2
+pyproj>=3.8
+geopandas>=1.2
+pyogrio>=0.13
+requests>=2.32

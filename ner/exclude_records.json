@@ -1,0 +1,4 @@
+[
+  {"file": "annotations_master_89.jsonl", "id": 80, "reason": "duplicate of id 58; 58 follows conventions (closing includes 'to', MERIDIAN/ALIQUOT_PART include 'the', no PLSS_CORNER on a lot corner)"},
+  {"file": "annotations_master_89.jsonl", "id": 55, "reason": "duplicate of id 46; 'and running' is the first call marker with no preceding 'thence', so it is THENCE as in id 46"}
+]
