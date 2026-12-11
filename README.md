@@ -10,6 +10,10 @@ Install [PyTorch](https://pytorch.org/get-started/locally/) for your GPU, then:
 pip install -r requirements.txt -r requirements-ner.txt
 ```
 
+## Use the trained weights
+
+To skip training, download `final_all.zip` from this repository's Releases page and unzip it so the files are in `models/final_all/` (`config.json`, `model.safetensors`, `tokenizer.json`, `tokenizer_config.json`). Then go to Run.
+
 ## Train
 
 ```
